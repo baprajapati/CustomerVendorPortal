@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<edmx:Edmx Version="3.0" xmlns:edmx="http://schemas.microsoft.com/ado/2009/11/edmx">
+ <!-- EF Designer content (DO NOT EDIT MANUALLY BELOW HERE) -->
+  <edmx:Designer xmlns="http://schemas.microsoft.com/ado/2009/11/edmx">
+    <!-- Diagram content (shape and connector positions) -->
+    <edmx:Diagrams>
+      <Diagram DiagramId="aa6e6fc58c324330971be2f455c3d21d" Name="Diagram1">
+        <EntityTypeShape EntityType="OnboardingERPLNModel.cvptfcmg011" Width="1.5" PointX="0.75" PointY="0.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="OnboardingERPLNModel.tccom130" Width="1.5" PointX="2.75" PointY="0.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="OnboardingERPLNModel.tccom140" Width="1.5" PointX="4.75" PointY="0.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="OnboardingERPLNModel.tcibd301" Width="1.5" PointX="6.75" PointY="0.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="OnboardingERPLNModel.tcmcs002" Width="1.5" PointX="6.75" PointY="3.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="OnboardingERPLNModel.tcmcs013" Width="1.5" PointX="6.75" PointY="7.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="OnboardingERPLNModel.tcmcs031" Width="1.5" PointX="8.75" PointY="0.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="OnboardingERPLNModel.tcmcs040" Width="1.5" PointX="8.75" PointY="3.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="OnboardingERPLNModel.tcmcs041" Width="1.5" PointX="8.75" PointY="7.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="OnboardingERPLNModel.tcmcs046" Width="1.5" PointX="10.75" PointY="0.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="OnboardingERPLNModel.tcmcs055" Width="1.5" PointX="10.75" PointY="3.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="OnboardingERPLNModel.tcmcs064" Width="1.5" PointX="12.75" PointY="0.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="OnboardingERPLNModel.tcmcs066" Width="1.5" PointX="12.75" PointY="6.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="OnboardingERPLNModel.tfacr001" Width="1.5" PointX="6.75" PointY="12.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="OnboardingERPLNModel.cvptccom100" Width="1.5" PointX="12.75" PointY="9.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="OnboardingERPLNModel.cvptccom110" Width="1.5" PointX="0.75" PointY="13.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="OnboardingERPLNModel.cvptccom111" Width="1.5" PointX="14.75" PointY="0.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="OnboardingERPLNModel.cvptccom112" Width="1.5" PointX="14.75" PointY="11.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="OnboardingERPLNModel.cvptccom114" Width="1.5" PointX="16.75" PointY="0.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="OnboardingERPLNModel.cvptccom115" Width="1.5" PointX="6.75" PointY="16.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="OnboardingERPLNModel.cvptccom120" Width="1.5" PointX="16.75" PointY="11.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="OnboardingERPLNModel.cvptccom121" Width="1.5" PointX="2.75" PointY="17.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="OnboardingERPLNModel.cvptccom122" Width="1.5" PointX="18.75" PointY="0.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="OnboardingERPLNModel.cvptccom124" Width="1.5" PointX="18.75" PointY="19.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="OnboardingERPLNModel.cvptccom125" Width="1.5" PointX="20.75" PointY="0.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="OnboardingERPLNModel.AgentSale" Width="1.5" PointX="5.375" PointY="20.75" />
+        <EntityTypeShape EntityType="OnboardingERPLNModel.CSR_Tbl" Width="1.5" PointX="7.375" PointY="20.75" />
+        <EntityTypeShape EntityType="OnboardingERPLNModel.CurrencyCodeMaster" Width="1.5" PointX="9.375" PointY="20.75" />
+        <EntityTypeShape EntityType="OnboardingERPLNModel.Cust_reg_tbl" Width="1.5" PointX="25.875" PointY="36.5" />
+        <EntityTypeShape EntityType="OnboardingERPLNModel.CustomerApproval" Width="1.5" PointX="28.125" PointY="37.375" />
+        <EntityTypeShape EntityType="OnboardingERPLNModel.CustomerFile" Width="1.5" PointX="28.125" PointY="49.5" />
+        <EntityTypeShape EntityType="OnboardingERPLNModel.CustomerPaymentTermsMaster" Width="1.5" PointX="21.375" PointY="6.75" />
+        <EntityTypeShape EntityType="OnboardingERPLNModel.CustomerTypeMaster" Width="1.5" PointX="21.375" PointY="9.75" />
+        <EntityTypeShape EntityType="OnboardingERPLNModel.DocumentSequencePrefix" Width="1.5" PointX="21.375" PointY="12.75" />
+        <EntityTypeShape EntityType="OnboardingERPLNModel.EmailHistory" Width="1.5" PointX="21.375" PointY="15.75" />
+        <EntityTypeShape EntityType="OnboardingERPLNModel.ExceptionLog" Width="1.5" PointX="21.375" PointY="19.75" />
+        <EntityTypeShape EntityType="OnboardingERPLNModel.GSTType_Master" Width="1.5" PointX="23.375" PointY="0.75" />
+        <EntityTypeShape EntityType="OnboardingERPLNModel.Lx_AVM" Width="1.5" PointX="23.375" PointY="3.75" />
+        <EntityTypeShape EntityType="OnboardingERPLNModel.Lx_CustomerMaster" Width="1.5" PointX="5.375" PointY="23.75" />
+        <EntityTypeShape EntityType="OnboardingERPLNModel.Lx_GSV" Width="1.5" PointX="7.375" PointY="23.75" />
+        <EntityTypeShape EntityType="OnboardingERPLNModel.LX_TaxCode" Width="1.5" PointX="26.625" PointY="53.625" />
+        <EntityTypeShape EntityType="OnboardingERPLNModel.Orginzation_StatusMaster" Width="1.5" PointX="9.375" PointY="23.75" />
+        <EntityTypeShape EntityType="OnboardingERPLNModel.ParameterConfiguration" Width="1.5" PointX="23.375" PointY="8.75" />
+        <EntityTypeShape EntityType="OnboardingERPLNModel.PaymentTermsMaster" Width="1.5" PointX="11.375" PointY="23.75" />
+        <EntityTypeShape EntityType="OnboardingERPLNModel.PayTypeMaster" Width="1.5" PointX="26.625" PointY="31.375" />
+        <EntityTypeShape EntityType="OnboardingERPLNModel.tbl_Users" Width="1.5" PointX="23.625" PointY="27.125" />
+        <EntityTypeShape EntityType="OnboardingERPLNModel.VDocumentSequencePrefix" Width="1.5" PointX="21.375" PointY="23.75" />
+        <EntityTypeShape EntityType="OnboardingERPLNModel.VendorFile" Width="1.5" PointX="28.125" PointY="19.625" />
+        <EntityTypeShape EntityType="OnboardingERPLNModel.VendorNatureService" Width="1.5" PointX="25.375" PointY="0.75" />
+        <EntityTypeShape EntityType="OnboardingERPLNModel.VendorTypeMaster" Width="1.5" PointX="26.625" PointY="8.375" />
+        <EntityTypeShape EntityType="OnboardingERPLNModel.WarehouseMaster" Width="1.5" PointX="25.375" PointY="3.75" />
+        <EntityTypeShape EntityType="OnboardingERPLNModel.webpages_Membership" Width="1.5" PointX="11.375" PointY="26.75" />
+        <EntityTypeShape EntityType="OnboardingERPLNModel.webpages_OAuthMembership" Width="1.5" PointX="27.375" PointY="0.75" />
+        <EntityTypeShape EntityType="OnboardingERPLNModel.webpages_Roles" Width="1.5" PointX="21.375" PointY="28.625" />
+        <EntityTypeShape EntityType="OnboardingERPLNModel.StateCodeMaster" Width="1.5" PointX="27.375" PointY="3.75" />
+        <AssociationConnector Association="OnboardingERPLNModel.FK_Cust_reg_tbl_tbl_Users" />
+        <AssociationConnector Association="OnboardingERPLNModel.FK_CustomerApproval_Cust_reg_tbl" />
+        <AssociationConnector Association="OnboardingERPLNModel.FK_CustomerFiles_Cust_reg_tbl" />
+        <AssociationConnector Association="OnboardingERPLNModel.FK_CustomerApproval_tbl_Users" />
+        <AssociationConnector Association="OnboardingERPLNModel.webpages_UsersInRoles" />
+        <EntityTypeShape EntityType="OnboardingERPLNModel.Vend_reg_tbl" Width="1.5" PointX="25.875" PointY="12.25" />
+        <EntityTypeShape EntityType="OnboardingERPLNModel.VendorApproval" Width="1.5" PointX="28.875" PointY="29.25" />
+        <AssociationConnector Association="OnboardingERPLNModel.FK_VendorApproval_LX_TaxCode" />
+        <AssociationConnector Association="OnboardingERPLNModel.FK_VendorApproval_PayTypeMaster" />
+        <AssociationConnector Association="OnboardingERPLNModel.FK_Vend_reg_tbl_tbl_Users" />
+        <AssociationConnector Association="OnboardingERPLNModel.FK_VendorApproval_tbl_Users" />
+        <AssociationConnector Association="OnboardingERPLNModel.FK_VendorApproval_Vend_reg_tbl" />
+        <AssociationConnector Association="OnboardingERPLNModel.FK_VendorFiles_Vend_reg_tbl" />
+        <AssociationConnector Association="OnboardingERPLNModel.FK_VendorApproval_VendorTypeMaster" />
+        </Diagram>
+    </edmx:Diagrams>
+  </edmx:Designer>
+</edmx:Edmx>

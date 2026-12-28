@@ -1,0 +1,15 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Web;
+
+namespace OnboardingERPLN.Code
+{
+    public enum ApprovarRoleEnum
+    {
+        NextApprover = 1,
+        LegalDepartment = 4,
+        FinanceDepartment = 5,
+        ITDepartment = 6
+    }
+}

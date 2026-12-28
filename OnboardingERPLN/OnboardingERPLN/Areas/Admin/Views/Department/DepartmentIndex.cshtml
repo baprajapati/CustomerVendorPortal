@@ -1,0 +1,166 @@
+﻿@{
+    ViewBag.Title = "Department";
+    Layout = "~/Areas/Admin/Views/Shared/_Layout.cshtml";
+}
+@section scripts{
+    <script>
+        var users;
+        var onClickSearch = false;
+
+        function getDepartments() {
+            users = $('#lstDepartments').DataTable
+                ({
+                    "language":
+                    {
+                        "processing": "<div class='overlay custom-loader-background'><i class='fa fa-cog fa-spin custom-loader-color'></i></div>"
+                    },
+                    "processing": true,
+                    "serverSide": true,
+                    "lengthMenu": convertStringToArray('10,50,100,200,500', ','),
+                    "pageLength": '50',
+                    "ajax":
+                    {
+                        "url": '@Url.Action("GetDepartment", new { area = "Admin", controller = "Department" })',
+                        "type": "POST",
+                        "dataType": "JSON",
+                        "data": function (d) {
+                            return d;
+                        }
+                    },
+                    "bFilter": false,
+                    "scrollX": true,
+                    "autoWidth": false,
+                    "searching": false,
+                    "info": true,
+                    'aaSorting': [[0, 'desc']],
+                    "columns": [
+                        {
+                            "data": "Seg_ID", "name": "Seg_ID"
+                        },
+                        {
+                            "data": "Dept_Code", "name": "Dept_Code"
+                        },
+                        {
+                            "data": "Dept_Desc", "name": "Dept_Desc"
+                        },
+                        {
+                            "render": function (data, type, row, meta) {
+                                return row.IsActive
+                                    ? "Active"
+                                    : "Inactive"
+                            }, "targets": 'no-sort', "orderable": false
+                        },
+                        {
+                            "render": function (data, type, row, meta) {
+                                return "<a href='@Url.Action("EditDepartment", new { area = "Admin", controller = "Department" })/" + row.GSV_ID + "' class='icon-pencil' title='Edit'>Edit</a>"
+                            }, "targets": 'no-sort', "orderable": false
+                        },
+                        {
+                            "render": function (data, type, row, meta) {
+                                return row.IsActive
+                                    ? "<a  href='javascript:void(0);' data-departmentid=" + row.GSV_ID + " title='Inactivate' class='icon-remove btn-cross-red activeUser'>Inactivate</a>"
+                                    : "<a  href='javascript:void(0);' data-departmentid=" + row.GSV_ID + " title='Activate' class='icon-remove btn-cross-red inactiveUser'>Activate</a>"
+                            }, "targets": 'no-sort', "orderable": false
+                        }
+                    ]
+                });
+        }
+
+        jQuery(document).ready(function () {
+            getDepartments();
+
+            $('#lstDepartments').on('click', '.activeUser', function () {
+                var userID = $(this).data('departmentid');
+                bootbox.confirm("Are you sure want to inactivate ?", function (result) {
+                    if (result) {
+                        $.ajax({
+                            url: '@Url.Action("ActiveDeactiveDepartment", new { area = "Admin", controller = "Department" })/' + userID + "?status=false",
+                            type: "GET",
+                            contentType: "application/json; charset=utf-8",
+                            dataType: "json",
+                            success: function (response) {
+                                if (response.status) {
+                                    toastr.success("Department inactivated successfully.", "Department");
+                                    users.draw();
+                                } else {
+                                    toastr.error(response.result, "Department");
+                                }
+                            },
+                            error: function (response) {
+                                toastr.error(response.responseText, "Department");
+                            }
+                        });
+                    }
+                });
+            });
+
+            $('#lstDepartments').on('click', '.inactiveUser', function () {
+                var userID = $(this).data('departmentid');
+                bootbox.confirm("Are you sure want to activate ?", function (result) {
+                    if (result) {
+                        $.ajax({
+                            url: '@Url.Action("ActiveDeactiveDepartment", new { area = "Admin", controller = "Department" })/' + userID + "?status=true",
+                            type: "GET",
+                            contentType: "application/json; charset=utf-8",
+                            dataType: "json",
+                            success: function (response) {
+                                if (response.status) {
+                                    toastr.success("Department activated successfully.", "Department");
+                                    users.draw();
+                                } else {
+                                    toastr.error(response.result, "Department");
+                                }
+                            },
+                            error: function (response) {
+                                toastr.error(response.responseText, "Department");
+                            }
+                        });
+                    }
+                });
+            });
+
+            $(".export-button").click(function () {
+                window.location.href = '@Url.Action("DownloadExcel", new { area = "Admin", controller = "Department" })';
+            });
+        });
+    </script>
+}
+<div class="content-wrapper">
+    <section class="content-header">
+        <div class="container-fluid">
+            <div class="row mb-2">
+                <div class="col-sm-6">
+                    <h1>Departments</h1>
+                </div>
+                <div class="col-sm-6">
+                    <div class="form_group text-right">
+                        <input type="button" value="Export" class="btn btn-primary export-button" />
+                        @Html.ActionLink("Add New Department", "AddDepartment", new { controller = "Department" }, new { @class = "btn btn-primary" })
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="content">
+        <div class="row">
+            <div class="col-12">
+                <div class="card">
+                    <div class="card-body">
+                        <table class="table table-striped table-bordered table-hover" id="lstDepartments">
+                            <thead class="table_header">
+                                <tr>
+                                    <th>Seg Code</th>
+                                    <th>Dept Code</th>
+                                    <th>Description</th>
+                                    <th>Status</th>
+                                    <th>Edit</th>
+                                    <th>Delete</th>
+                                </tr>
+                            </thead>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+</div>

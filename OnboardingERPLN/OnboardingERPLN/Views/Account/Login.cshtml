@@ -1,0 +1,168 @@
+﻿@model OnboardingERPLN.ViewModels.LoginViewModel
+@using CaptchaMvc.HtmlHelpers
+
+@{
+    ViewBag.Title = "Login";
+    Layout = "~/Views/Shared/_LayoutOuter.cshtml";
+}
+
+<div id="app">
+    <main>
+        <div class="section body-container landing-page-container">
+            <div class="">
+                <div class="row v-middle">
+                    <div class="twelve columns left text-center">
+                        <img src="~/Content/Login/TG_MainLogo.jpg" alt="Techno&#39;s signup landing page" class="top-img">
+                        <h3 style=" top: -30px; margin: 0; font-weight: bold;">Technocraft Vendor & Customer On-Boarding Portal</h3>
+                    </div>
+                </div>
+                <div class="row v-middle">
+                    <div class="eight columns left" style="box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;">
+                        <img src="~/Content/Login/LeftTGLogo.jpg" alt="Techno&#39;s signup landing page" class="left-img">
+                    </div>
+                    <div class="four columns right" style="box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;margin:1%;">
+                        <div class="phone-no-container" style="margin: 14%;">
+                            <h1 class="text-black landing-head"> Signin now </h1>
+                            <form class="mdmd signup-mobile-form" style="margin:0;">
+                                @Html.ValidationSummary(true, null, new { @class = "error" })
+
+                                <div data-v-24b04a24="" class="signup-mobile-input su-input-group su-static-label" data-v-69ce196a="">
+                                    <label data-v-24b04a24="" class="su-input-label su-visible">Email / UserId</label>
+                                    @Html.TextBoxFor(m => m.Email, new { @class = "su-spinner", autocorrect = "off", placeholder = "", autofocus = "autofocus" })
+                                    <div>
+                                        @Html.ValidationMessageFor(m => m.Email, "", new { @class = "error" })
+                                    </div>
+                                </div>
+                                <div data-v-24b04a24="" class="signup-mobile-input su-input-group su-static-label" data-v-69ce196a="">
+                                    <label data-v-24b04a24="" class="su-input-label su-visible">Password</label>
+                                    @Html.PasswordFor(m => m.Password, new { @class = "su-spinner", autocorrect = "off", placeholder = "" })
+                                    <div>
+                                        @Html.ValidationMessageFor(m => m.Password, "", new { @class = "error" })
+                                    </div>
+                                </div>
+                                <div data-v-24b04a24="" class="signup-mobile-input su-input-group su-static-label" data-v-69ce196a="">
+                                    @Html.Captcha("Reload", "Enter Captcha Value", 6, "Captcha must be required.", true)
+                                </div>
+
+                                <button data-v-26dfdbb3="" type="submit" class="button button-blue signup-mobile-submit" data-v-69ce196a="">
+                                    <span class="js-otp-lable">Send OTP</span>
+                                </button><br />
+                                <a href="@Url.Action("ForgotPassword", "Account")">Forgot/Reset your Password?</a>
+                            </form>
+                            <form class="md js-submit-otp-form">
+                                <div data-v-24b04a24="" class="signup-otp-input su-input-group su-static-label js-otp hide" data-v-69ce196a="">
+                                    <label data-v-24b04a24="" class="su-input-label su-visible">OTP</label>
+                                    @Html.TextBoxFor(model => model.OTP, new { @class = "su-spinner", autocorrect = "off", placeholder = "" })
+                                    <div>
+                                        <span class="js-otp-error error hide">Incorrect OTP</span>
+                                    </div>
+                                </div>
+                                <button data-v-26dfdbb3="" type="submit" class="button button-blue signup-otp-submit js-submit-otp js-otp hide" data-v-69ce196a="">
+                                    Submit
+                                </button>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+    <!---->
+</div>
+@section scripts{
+    <script>
+        function sendOtpLogin() {
+            $.ajax({
+                url: '@Url.Action("SendOtpLogin", new { area = "", controller = "Account" })',
+                type: "POST",
+                data: JSON.stringify({
+                    email: $("#Email").val(),
+                    password: $("#Password").val()
+                }),
+                contentType: "application/json; charset=utf-8",
+                dataType: "json",
+                success: function (response) {
+                    if (response.status) {
+                        $(".js-otp").removeClass("hide");
+                        $(".signup-mobile-input").addClass("hide");
+                        $(".signup-mobile-submit").addClass("hide");
+                        $(".signup-mobile-form").addClass("hide");
+
+                        toastr.success("OTP sent successfully, please check your email inbox.", "Login");
+                    } else {
+                        toastr.error(response.result, "Login");
+                        setTimeout(function () {
+                            window.location.reload();
+                        }, 1000);
+                    }
+                },
+                error: function (response) {
+                    toastr.error(response.responseText, "Login");
+                    setTimeout(function () {
+                        window.location.reload();
+                    }, 1000);
+                }
+            });
+        }
+
+        function submitOtp() {
+            $.ajax({
+                url: '@Url.Action("SubmitLogin", new { area = "", controller = "Account" })',
+                type: "POST",
+                data: JSON.stringify({
+                    email: $("#Email").val(),
+                    password: $("#Password").val(),
+                    otp: $("#OTP").val()
+                }),
+                contentType: "application/json; charset=utf-8",
+                dataType: "json",
+                success: function (response) {
+                    $(".js-submit-otp").html("Submit");
+
+                    if (response.status) {
+                        window.location.href = response.result;
+                    } else {
+                        $(".js-otp-error").removeClass("hide");
+                    }
+                },
+                error: function (response) {
+                    toastr.error(response.responseText, "Login");
+                }
+            });
+        }
+
+        jQuery(document).ready(function () {
+            $(".signup-mobile-form").submit(function (e) {
+                e.preventDefault();
+
+                if (!$(".signup-mobile-form").valid())
+                    return;
+
+                $(".signup-mobile-submit").html("Loading...");
+
+                validateCaptcha(function (response) {
+                    if (response.status) {
+                        sendOtpLogin();
+                    } else {
+                        $(".signup-mobile-submit").html("Send OTP");
+                        toastr.error("Captcha is not valid", "Login");
+                        setTimeout(function () {
+                            window.location.reload();
+                        }, 1000);
+                    }
+                });
+            });
+
+            $(".js-submit-otp-form").submit(function (e) {
+                e.preventDefault();
+
+                if (!$(".js-submit-otp-form").valid())
+                    return;
+
+                $(".js-submit-otp").html("Loading...");
+
+                submitOtp();
+            });
+        });
+    </script>
+}

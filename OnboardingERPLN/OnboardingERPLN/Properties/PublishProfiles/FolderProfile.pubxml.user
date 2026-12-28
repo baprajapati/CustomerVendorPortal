@@ -1,0 +1,739 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+This file is used by the publish/package process of your Web project. You can customize the behavior of this process
+by editing this MSBuild file. In order to learn more about this please visit https://go.microsoft.com/fwlink/?LinkID=208121. 
+-->
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <TimeStampOfAssociatedLegacyPublishXmlFile />
+    <_PublishTargetUrl>C:\KSSL Development\Onboarding_Development\Application\PublishCode</_PublishTargetUrl>
+  </PropertyGroup>
+  <ItemGroup>
+    <File Include="Areas/Admin/Views/Customer/CustomerIndex.cshtml">
+      <publishTime>09/03/2022 16:56:16</publishTime>
+    </File>
+    <File Include="Areas/Admin/Views/Customer/CustomerIndexApproved.cshtml">
+      <publishTime>09/01/2022 13:14:57</publishTime>
+    </File>
+    <File Include="Areas/Admin/Views/Department/AddDepartment.cshtml">
+      <publishTime>07/09/2022 11:34:37</publishTime>
+    </File>
+    <File Include="Areas/Admin/Views/Department/DepartmentIndex.cshtml">
+      <publishTime>07/22/2022 10:42:45</publishTime>
+    </File>
+    <File Include="Areas/Admin/Views/Department/EditDepartment.cshtml">
+      <publishTime>07/09/2022 11:34:37</publishTime>
+    </File>
+    <File Include="Areas/Admin/Views/Shared/_Layout.cshtml">
+      <publishTime>05/26/2023 11:25:31</publishTime>
+    </File>
+    <File Include="Areas/Admin/Views/User/AddUser.cshtml">
+      <publishTime>09/14/2022 19:08:16</publishTime>
+    </File>
+    <File Include="Areas/Admin/Views/User/EditUser.cshtml">
+      <publishTime>08/12/2022 17:32:13</publishTime>
+    </File>
+    <File Include="Areas/Admin/Views/User/UserIndex.cshtml">
+      <publishTime>10/10/2022 12:14:36</publishTime>
+    </File>
+    <File Include="Areas/Admin/Views/Vendor/VendorIndex.cshtml">
+      <publishTime>09/03/2022 16:56:16</publishTime>
+    </File>
+    <File Include="Areas/Admin/Views/Vendor/VendorIndexApproved.cshtml">
+      <publishTime>09/01/2022 13:14:57</publishTime>
+    </File>
+    <File Include="Areas/Admin/Views/web.config">
+      <publishTime>07/09/2022 11:34:37</publishTime>
+    </File>
+    <File Include="Areas/Users/Views/Customer/AddCustomer.cshtml">
+      <publishTime>07/09/2022 11:34:37</publishTime>
+    </File>
+    <File Include="Areas/Users/Views/Customer/CustomerIndex.cshtml">
+      <publishTime>09/06/2022 22:18:59</publishTime>
+    </File>
+    <File Include="Areas/Users/Views/Customer/CustomerIndexApproved.cshtml">
+      <publishTime>09/01/2022 13:14:57</publishTime>
+    </File>
+    <File Include="Areas/Users/Views/Shared/_Layout.cshtml">
+      <publishTime>05/26/2023 11:25:38</publishTime>
+    </File>
+    <File Include="Areas/Users/Views/Vendor/AddVendor.cshtml">
+      <publishTime>07/22/2022 10:42:45</publishTime>
+    </File>
+    <File Include="Areas/Users/Views/Vendor/VendorIndex.cshtml">
+      <publishTime>04/05/2023 19:41:42</publishTime>
+    </File>
+    <File Include="Areas/Users/Views/Vendor/VendorIndexApproved.cshtml">
+      <publishTime>04/05/2023 19:42:16</publishTime>
+    </File>
+    <File Include="Areas/Users/Views/web.config">
+      <publishTime>07/09/2022 11:34:37</publishTime>
+    </File>
+    <File Include="bin/Antlr3.Runtime.dll">
+      <publishTime>09/10/2013 16:29:20</publishTime>
+    </File>
+    <File Include="bin/Antlr3.Runtime.pdb">
+      <publishTime>09/10/2013 16:29:20</publishTime>
+    </File>
+    <File Include="bin/CVPortal.dll">
+      <publishTime>05/28/2023 17:57:00</publishTime>
+    </File>
+    <File Include="bin/CVPortal.pdb">
+      <publishTime>05/28/2023 17:57:00</publishTime>
+    </File>
+    <File Include="bin/EntityFramework.dll">
+      <publishTime>10/23/2017 13:15:18</publishTime>
+    </File>
+    <File Include="bin/EntityFramework.SqlServer.dll">
+      <publishTime>10/23/2017 13:15:20</publishTime>
+    </File>
+    <File Include="bin/Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll">
+      <publishTime>09/05/2018 16:10:50</publishTime>
+    </File>
+    <File Include="bin/Microsoft.Web.Infrastructure.dll">
+      <publishTime>07/25/2012 11:48:56</publishTime>
+    </File>
+    <File Include="bin/Newtonsoft.Json.dll">
+      <publishTime>04/22/2019 01:06:16</publishTime>
+    </File>
+    <File Include="bin/NReco.PdfGenerator.dll">
+      <publishTime>06/13/2020 20:33:06</publishTime>
+    </File>
+    <File Include="bin/roslyn/csc.exe">
+      <publishTime>08/08/2018 05:38:48</publishTime>
+    </File>
+    <File Include="bin/roslyn/csc.exe.config">
+      <publishTime>08/08/2018 12:18:12</publishTime>
+    </File>
+    <File Include="bin/roslyn/csc.rsp">
+      <publishTime>08/08/2018 12:09:42</publishTime>
+    </File>
+    <File Include="bin/roslyn/csi.exe">
+      <publishTime>08/08/2018 05:38:48</publishTime>
+    </File>
+    <File Include="bin/roslyn/csi.exe.config">
+      <publishTime>08/08/2018 12:18:34</publishTime>
+    </File>
+    <File Include="bin/roslyn/csi.rsp">
+      <publishTime>08/08/2018 12:09:56</publishTime>
+    </File>
+    <File Include="bin/roslyn/Microsoft.Build.Tasks.CodeAnalysis.dll">
+      <publishTime>08/08/2018 05:38:48</publishTime>
+    </File>
+    <File Include="bin/roslyn/Microsoft.CodeAnalysis.CSharp.dll">
+      <publishTime>08/08/2018 05:38:48</publishTime>
+    </File>
+    <File Include="bin/roslyn/Microsoft.CodeAnalysis.CSharp.Scripting.dll">
+      <publishTime>08/08/2018 05:38:48</publishTime>
+    </File>
+    <File Include="bin/roslyn/Microsoft.CodeAnalysis.dll">
+      <publishTime>08/08/2018 05:38:48</publishTime>
+    </File>
+    <File Include="bin/roslyn/Microsoft.CodeAnalysis.Scripting.dll">
+      <publishTime>08/08/2018 05:38:48</publishTime>
+    </File>
+    <File Include="bin/roslyn/Microsoft.CodeAnalysis.VisualBasic.dll">
+      <publishTime>08/08/2018 05:38:48</publishTime>
+    </File>
+    <File Include="bin/roslyn/Microsoft.CSharp.Core.targets">
+      <publishTime>08/08/2018 12:09:42</publishTime>
+    </File>
+    <File Include="bin/roslyn/Microsoft.DiaSymReader.Native.amd64.dll">
+      <publishTime>12/05/2017 09:36:44</publishTime>
+    </File>
+    <File Include="bin/roslyn/Microsoft.DiaSymReader.Native.x86.dll">
+      <publishTime>12/05/2017 09:36:44</publishTime>
+    </File>
+    <File Include="bin/roslyn/Microsoft.Managed.Core.targets">
+      <publishTime>08/08/2018 12:09:42</publishTime>
+    </File>
+    <File Include="bin/roslyn/Microsoft.VisualBasic.Core.targets">
+      <publishTime>08/08/2018 12:09:42</publishTime>
+    </File>
+    <File Include="bin/roslyn/Microsoft.Win32.Primitives.dll">
+      <publishTime>11/05/2016 18:55:32</publishTime>
+    </File>
+    <File Include="bin/roslyn/System.AppContext.dll">
+      <publishTime>11/05/2016 18:55:34</publishTime>
+    </File>
+    <File Include="bin/roslyn/System.Collections.Immutable.dll">
+      <publishTime>05/16/2018 03:29:34</publishTime>
+    </File>
+    <File Include="bin/roslyn/System.Console.dll">
+      <publishTime>11/05/2016 18:55:48</publishTime>
+    </File>
+    <File Include="bin/roslyn/System.Diagnostics.DiagnosticSource.dll">
+      <publishTime>11/05/2016 18:55:52</publishTime>
+    </File>
+    <File Include="bin/roslyn/System.Diagnostics.FileVersionInfo.dll">
+      <publishTime>11/05/2016 18:55:56</publishTime>
+    </File>
+    <File Include="bin/roslyn/System.Diagnostics.StackTrace.dll">
+      <publishTime>11/05/2016 18:55:52</publishTime>
+    </File>
+    <File Include="bin/roslyn/System.Globalization.Calendars.dll">
+      <publishTime>11/05/2016 18:56:02</publishTime>
+    </File>
+    <File Include="bin/roslyn/System.IO.Compression.dll">
+      <publishTime>11/05/2016 18:56:08</publishTime>
+    </File>
+    <File Include="bin/roslyn/System.IO.Compression.ZipFile.dll">
+      <publishTime>11/05/2016 18:56:04</publishTime>
+    </File>
+    <File Include="bin/roslyn/System.IO.FileSystem.dll">
+      <publishTime>11/05/2016 18:56:08</publishTime>
+    </File>
+    <File Include="bin/roslyn/System.IO.FileSystem.Primitives.dll">
+      <publishTime>11/05/2016 18:56:08</publishTime>
+    </File>
+    <File Include="bin/roslyn/System.Net.Http.dll">
+      <publishTime>11/05/2016 18:56:30</publishTime>
+    </File>
+    <File Include="bin/roslyn/System.Net.Sockets.dll">
+      <publishTime>11/05/2016 18:56:34</publishTime>
+    </File>
+    <File Include="bin/roslyn/System.Reflection.Metadata.dll">
+      <publishTime>05/16/2018 03:29:44</publishTime>
+    </File>
+    <File Include="bin/roslyn/System.Runtime.InteropServices.RuntimeInformation.dll">
+      <publishTime>11/05/2016 18:57:00</publishTime>
+    </File>
+    <File Include="bin/roslyn/System.Security.Cryptography.Algorithms.dll">
+      <publishTime>11/05/2016 18:57:14</publishTime>
+    </File>
+    <File Include="bin/roslyn/System.Security.Cryptography.Encoding.dll">
+      <publishTime>11/05/2016 18:57:08</publishTime>
+    </File>
+    <File Include="bin/roslyn/System.Security.Cryptography.Primitives.dll">
+      <publishTime>11/05/2016 18:57:18</publishTime>
+    </File>
+    <File Include="bin/roslyn/System.Security.Cryptography.X509Certificates.dll">
+      <publishTime>11/05/2016 18:57:18</publishTime>
+    </File>
+    <File Include="bin/roslyn/System.Text.Encoding.CodePages.dll">
+      <publishTime>11/05/2016 18:57:20</publishTime>
+    </File>
+    <File Include="bin/roslyn/System.Threading.Tasks.Extensions.dll">
+      <publishTime>11/05/2016 18:57:24</publishTime>
+    </File>
+    <File Include="bin/roslyn/System.ValueTuple.dll">
+      <publishTime>11/05/2016 18:57:30</publishTime>
+    </File>
+    <File Include="bin/roslyn/System.Xml.ReaderWriter.dll">
+      <publishTime>11/05/2016 18:57:36</publishTime>
+    </File>
+    <File Include="bin/roslyn/System.Xml.XmlDocument.dll">
+      <publishTime>11/05/2016 18:57:34</publishTime>
+    </File>
+    <File Include="bin/roslyn/System.Xml.XPath.dll">
+      <publishTime>11/05/2016 18:57:40</publishTime>
+    </File>
+    <File Include="bin/roslyn/System.Xml.XPath.XDocument.dll">
+      <publishTime>11/05/2016 18:57:34</publishTime>
+    </File>
+    <File Include="bin/roslyn/vbc.exe">
+      <publishTime>08/08/2018 05:38:48</publishTime>
+    </File>
+    <File Include="bin/roslyn/vbc.exe.config">
+      <publishTime>08/08/2018 12:18:18</publishTime>
+    </File>
+    <File Include="bin/roslyn/vbc.rsp">
+      <publishTime>08/08/2018 12:09:46</publishTime>
+    </File>
+    <File Include="bin/roslyn/VBCSCompiler.exe">
+      <publishTime>08/08/2018 05:38:48</publishTime>
+    </File>
+    <File Include="bin/roslyn/VBCSCompiler.exe.config">
+      <publishTime>08/08/2018 12:18:16</publishTime>
+    </File>
+    <File Include="bin/System.Web.Helpers.dll">
+      <publishTime>11/28/2018 13:04:24</publishTime>
+    </File>
+    <File Include="bin/System.Web.Mvc.dll">
+      <publishTime>11/28/2018 12:59:46</publishTime>
+    </File>
+    <File Include="bin/System.Web.Optimization.dll">
+      <publishTime>02/11/2014 15:26:04</publishTime>
+    </File>
+    <File Include="bin/System.Web.Razor.dll">
+      <publishTime>11/28/2018 13:00:12</publishTime>
+    </File>
+    <File Include="bin/System.Web.WebPages.Deployment.dll">
+      <publishTime>11/28/2018 13:04:24</publishTime>
+    </File>
+    <File Include="bin/System.Web.WebPages.dll">
+      <publishTime>11/28/2018 13:04:24</publishTime>
+    </File>
+    <File Include="bin/System.Web.WebPages.Razor.dll">
+      <publishTime>11/28/2018 13:04:24</publishTime>
+    </File>
+    <File Include="bin/WebGrease.dll">
+      <publishTime>01/23/2014 13:57:34</publishTime>
+    </File>
+    <File Include="bin/WebMatrix.Data.dll">
+      <publishTime>04/11/2022 19:13:20</publishTime>
+    </File>
+    <File Include="bin/WebMatrix.WebData.dll">
+      <publishTime>04/11/2022 19:14:04</publishTime>
+    </File>
+    <File Include="Content/AdminLTE/bootstrap/js/bootstrap.bundle.min.js">
+      <publishTime>07/09/2022 11:34:37</publishTime>
+    </File>
+    <File Include="Content/AdminLTE/bootstrap/js/bootstrap.bundle.min.js.map">
+      <publishTime>07/09/2022 11:34:37</publishTime>
+    </File>
+    <File Include="Content/AdminLTE/bootstrap/js/bootstrap.min.js">
+      <publishTime>07/09/2022 11:34:37</publishTime>
+    </File>
+    <File Include="Content/AdminLTE/datatables-bs4/css/dataTables.bootstrap4.css">
+      <publishTime>07/09/2022 11:34:37</publishTime>
+    </File>
+    <File Include="Content/AdminLTE/datatables-bs4/css/dataTables.bootstrap4.min.css">
+      <publishTime>07/09/2022 11:34:37</publishTime>
+    </File>
+    <File Include="Content/AdminLTE/datatables-bs4/js/dataTables.bootstrap4.js">
+      <publishTime>07/09/2022 11:34:37</publishTime>
+    </File>
+    <File Include="Content/AdminLTE/datatables-bs4/js/dataTables.bootstrap4.min.js">
+      <publishTime>07/09/2022 11:34:37</publishTime>
+    </File>
+    <File Include="Content/AdminLTE/datatables/jquery.dataTables.js">
+      <publishTime>07/09/2022 11:34:37</publishTime>
+    </File>
+    <File Include="Content/AdminLTE/datatables/jquery.dataTables.min.js">
+      <publishTime>07/09/2022 11:34:37</publishTime>
+    </File>
+    <File Include="Content/AdminLTE/fontawesome-free/css/all.min.css">
+      <publishTime>07/09/2022 11:34:37</publishTime>
+    </File>
+    <File Include="Content/AdminLTE/fontawesome-free/css/fontawesome.min.css">
+      <publishTime>07/09/2022 11:34:37</publishTime>
+    </File>
+    <File Include="Content/AdminLTE/fontawesome-free/webfonts/fa-brands-400.eot">
+      <publishTime>07/09/2022 11:34:37</publishTime>
+    </File>
+    <File Include="Content/AdminLTE/fontawesome-free/webfonts/fa-brands-400.svg">
+      <publishTime>07/09/2022 11:34:37</publishTime>
+    </File>
+    <File Include="Content/AdminLTE/fontawesome-free/webfonts/fa-brands-400.ttf">
+      <publishTime>07/09/2022 11:34:37</publishTime>
+    </File>
+    <File Include="Content/AdminLTE/fontawesome-free/webfonts/fa-brands-400.woff">
+      <publishTime>07/09/2022 11:34:37</publishTime>
+    </File>
+    <File Include="Content/AdminLTE/fontawesome-free/webfonts/fa-brands-400.woff2">
+      <publishTime>07/09/2022 11:34:37</publishTime>
+    </File>
+    <File Include="Content/AdminLTE/fontawesome-free/webfonts/fa-regular-400.eot">
+      <publishTime>07/09/2022 11:34:37</publishTime>
+    </File>
+    <File Include="Content/AdminLTE/fontawesome-free/webfonts/fa-regular-400.svg">
+      <publishTime>07/09/2022 11:34:37</publishTime>
+    </File>
+    <File Include="Content/AdminLTE/fontawesome-free/webfonts/fa-regular-400.ttf">
+      <publishTime>07/09/2022 11:34:37</publishTime>
+    </File>
+    <File Include="Content/AdminLTE/fontawesome-free/webfonts/fa-regular-400.woff">
+      <publishTime>07/09/2022 11:34:37</publishTime>
+    </File>
+    <File Include="Content/AdminLTE/fontawesome-free/webfonts/fa-regular-400.woff2">
+      <publishTime>07/09/2022 11:34:37</publishTime>
+    </File>
+    <File Include="Content/AdminLTE/fontawesome-free/webfonts/fa-solid-900.eot">
+      <publishTime>07/09/2022 11:34:37</publishTime>
+    </File>
+    <File Include="Content/AdminLTE/fontawesome-free/webfonts/fa-solid-900.svg">
+      <publishTime>07/09/2022 11:34:37</publishTime>
+    </File>
+    <File Include="Content/AdminLTE/fontawesome-free/webfonts/fa-solid-900.ttf">
+      <publishTime>07/09/2022 11:34:37</publishTime>
+    </File>
+    <File Include="Content/AdminLTE/fontawesome-free/webfonts/fa-solid-900.woff">
+      <publishTime>07/09/2022 11:34:37</publishTime>
+    </File>
+    <File Include="Content/AdminLTE/fontawesome-free/webfonts/fa-solid-900.woff2">
+      <publishTime>07/09/2022 11:34:37</publishTime>
+    </File>
+    <File Include="Content/AdminLTE/icheck-bootstrap/icheck-bootstrap.min.css">
+      <publishTime>07/09/2022 11:34:37</publishTime>
+    </File>
+    <File Include="Content/AdminLTE/jquery/custom-jquery.validate.js">
+      <publishTime>07/09/2022 11:34:37</publishTime>
+    </File>
+    <File Include="Content/AdminLTE/jquery/jquery.min.js">
+      <publishTime>07/09/2022 11:34:37</publishTime>
+    </File>
+    <File Include="Content/AdminLTE/jquery/jquery.validate.js">
+      <publishTime>07/09/2022 11:34:37</publishTime>
+    </File>
+    <File Include="Content/AdminLTE/jquery/jquery.validate.unobtrusive.js">
+      <publishTime>07/09/2022 11:34:37</publishTime>
+    </File>
+    <File Include="Content/bootstrap-theme.css">
+      <publishTime>07/09/2022 11:34:37</publishTime>
+    </File>
+    <File Include="Content/bootstrap-theme.css.map">
+      <publishTime>07/09/2022 11:34:37</publishTime>
+    </File>
+    <File Include="Content/bootstrap-theme.min.css">
+      <publishTime>07/09/2022 11:34:37</publishTime>
+    </File>
+    <File Include="Content/bootstrap-theme.min.css.map">
+      <publishTime>07/09/2022 11:34:37</publishTime>
+    </File>
+    <File Include="Content/bootstrap.css">
+      <publishTime>07/09/2022 11:34:37</publishTime>
+    </File>
+    <File Include="Content/bootstrap.css.map">
+      <publishTime>07/09/2022 11:34:37</publishTime>
+    </File>
+    <File Include="Content/bootstrap.min.css">
+      <publishTime>07/09/2022 11:34:37</publishTime>
+    </File>
+    <File Include="Content/bootstrap.min.css.map">
+      <publishTime>07/09/2022 11:34:37</publishTime>
+    </File>
+    <File Include="Content/css/adminlte.min.css">
+      <publishTime>07/09/2022 11:34:37</publishTime>
+    </File>
+    <File Include="Content/css/adminlte.min.css.map">
+      <publishTime>07/09/2022 11:34:37</publishTime>
+    </File>
+    <File Include="Content/css/custom.css">
+      <publishTime>09/06/2022 22:18:59</publishTime>
+    </File>
+    <File Include="Content/css/dataTables.bootstrap.min.css">
+      <publishTime>07/09/2022 11:34:37</publishTime>
+    </File>
+    <File Include="Content/css/toastr.css">
+      <publishTime>07/09/2022 11:34:37</publishTime>
+    </File>
+    <File Include="Content/Documents/Customer.html">
+      <publishTime>05/26/2023 14:52:10</publishTime>
+    </File>
+    <File Include="Content/Documents/GSTEngineData.html">
+      <publishTime>07/09/2022 11:34:37</publishTime>
+    </File>
+    <File Include="Content/Documents/GSTHeaderInvoice.html">
+      <publishTime>05/26/2023 13:40:54</publishTime>
+    </File>
+    <File Include="Content/Documents/GSTItemInvoice.html">
+      <publishTime>07/09/2022 11:34:37</publishTime>
+    </File>
+    <File Include="Content/Documents/GSTMasterInvoice.html">
+      <publishTime>07/09/2022 11:34:37</publishTime>
+    </File>
+    <File Include="Content/Documents/nationtexmarket.PNG">
+      <publishTime>07/09/2022 11:34:37</publishTime>
+    </File>
+    <File Include="Content/Documents/satyamevjayte.PNG">
+      <publishTime>07/09/2022 11:34:37</publishTime>
+    </File>
+    <File Include="Content/Documents/suzuki-green-logo.PNG">
+      <publishTime>07/09/2022 11:34:37</publishTime>
+    </File>
+    <File Include="Content/Documents/suzuki-green-logo1.PNG">
+      <publishTime>07/09/2022 11:34:37</publishTime>
+    </File>
+    <File Include="Content/Documents/suzuki-logo.PNG">
+      <publishTime>07/09/2022 11:34:37</publishTime>
+    </File>
+    <File Include="Content/Documents/TG_MainLogo.jpg">
+      <publishTime>05/26/2023 13:40:33</publishTime>
+    </File>
+    <File Include="Content/Documents/Vendor.html">
+      <publishTime>05/26/2023 18:07:50</publishTime>
+    </File>
+    <File Include="Content/EmailTemplate/CustomerApproval.html">
+      <publishTime>07/12/2022 23:01:50</publishTime>
+    </File>
+    <File Include="Content/EmailTemplate/CustomerApproved.html">
+      <publishTime>07/12/2022 23:01:50</publishTime>
+    </File>
+    <File Include="Content/EmailTemplate/CustomerRejected.html">
+      <publishTime>07/12/2022 23:01:50</publishTime>
+    </File>
+    <File Include="Content/EmailTemplate/CustomerRequest.html">
+      <publishTime>07/12/2022 23:01:50</publishTime>
+    </File>
+    <File Include="Content/EmailTemplate/ForgotPassword.html">
+      <publishTime>10/10/2022 12:14:36</publishTime>
+    </File>
+    <File Include="Content/EmailTemplate/SendOTP.html">
+      <publishTime>07/12/2022 23:01:50</publishTime>
+    </File>
+    <File Include="Content/EmailTemplate/SendPassword.html">
+      <publishTime>07/12/2022 23:01:50</publishTime>
+    </File>
+    <File Include="Content/EmailTemplate/VendorApproval.html">
+      <publishTime>05/07/2023 14:24:45</publishTime>
+    </File>
+    <File Include="Content/EmailTemplate/VendorApproved.html">
+      <publishTime>05/07/2023 14:24:28</publishTime>
+    </File>
+    <File Include="Content/EmailTemplate/VendorRejected.html">
+      <publishTime>07/12/2022 23:01:50</publishTime>
+    </File>
+    <File Include="Content/EmailTemplate/VendorRequest.html">
+      <publishTime>07/12/2022 23:01:50</publishTime>
+    </File>
+    <File Include="Content/img/admin.png">
+      <publishTime>07/09/2022 11:34:37</publishTime>
+    </File>
+    <File Include="Content/img/AdminLTELogo.png">
+      <publishTime>07/09/2022 11:34:37</publishTime>
+    </File>
+    <File Include="Content/img/left-logo.jpg">
+      <publishTime>07/09/2022 11:34:37</publishTime>
+    </File>
+    <File Include="Content/img/left-logo.png">
+      <publishTime>07/09/2022 11:34:37</publishTime>
+    </File>
+    <File Include="Content/img/LeftTGLogo.jpg">
+      <publishTime>05/25/2023 23:36:09</publishTime>
+    </File>
+    <File Include="Content/img/loading.gif">
+      <publishTime>07/09/2022 11:34:37</publishTime>
+    </File>
+    <File Include="Content/img/main-logo.jpg">
+      <publishTime>07/09/2022 11:34:37</publishTime>
+    </File>
+    <File Include="Content/img/main-logo.png">
+      <publishTime>07/09/2022 11:34:37</publishTime>
+    </File>
+    <File Include="Content/img/right-logo.png">
+      <publishTime>07/09/2022 11:34:37</publishTime>
+    </File>
+    <File Include="Content/img/RightLogo.png">
+      <publishTime>05/26/2023 10:53:16</publishTime>
+    </File>
+    <File Include="Content/img/Suzuki-Logo.jpg">
+      <publishTime>07/09/2022 11:34:37</publishTime>
+    </File>
+    <File Include="Content/img/TG_MainLogo.jpg">
+      <publishTime>05/25/2023 23:34:23</publishTime>
+    </File>
+    <File Include="Content/img/user.jpg">
+      <publishTime>07/09/2022 11:34:37</publishTime>
+    </File>
+    <File Include="Content/img/user2-160x160.jpg">
+      <publishTime>07/09/2022 11:34:37</publishTime>
+    </File>
+    <File Include="Content/jquery-ui.css">
+      <publishTime>07/09/2022 23:33:08</publishTime>
+    </File>
+    <File Include="Content/js/additional-methods.min.js">
+      <publishTime>07/09/2022 11:34:37</publishTime>
+    </File>
+    <File Include="Content/js/adminlte.min.js">
+      <publishTime>07/09/2022 11:34:37</publishTime>
+    </File>
+    <File Include="Content/js/adminlte.min.js.map">
+      <publishTime>07/09/2022 11:34:37</publishTime>
+    </File>
+    <File Include="Content/js/bootbox.min.js">
+      <publishTime>07/09/2022 11:34:37</publishTime>
+    </File>
+    <File Include="Content/js/dataTables.bootstrap.min.js">
+      <publishTime>07/09/2022 11:34:37</publishTime>
+    </File>
+    <File Include="Content/js/demo.js">
+      <publishTime>07/09/2022 11:34:37</publishTime>
+    </File>
+    <File Include="Content/js/jquery.dataTables.min.js">
+      <publishTime>07/09/2022 11:34:37</publishTime>
+    </File>
+    <File Include="Content/js/toastr.js">
+      <publishTime>07/09/2022 11:34:37</publishTime>
+    </File>
+    <File Include="Content/Login/analytics.js.download">
+      <publishTime>07/09/2022 11:34:37</publishTime>
+    </File>
+    <File Include="Content/Login/app.5db8a232.css">
+      <publishTime>05/25/2023 23:00:15</publishTime>
+    </File>
+    <File Include="Content/Login/app.c40794df.js.download">
+      <publishTime>07/09/2022 11:34:37</publishTime>
+    </File>
+    <File Include="Content/Login/chunk-vendors.94fe66b6.css">
+      <publishTime>07/09/2022 11:34:37</publishTime>
+    </File>
+    <File Include="Content/Login/chunk-vendors.9e256f25.js.download">
+      <publishTime>07/09/2022 11:34:37</publishTime>
+    </File>
+    <File Include="Content/Login/css">
+      <publishTime>07/09/2022 11:34:37</publishTime>
+    </File>
+    <File Include="Content/Login/js">
+      <publishTime>07/09/2022 11:34:37</publishTime>
+    </File>
+    <File Include="Content/Login/landing.1b95a104.png">
+      <publishTime>07/09/2022 11:34:37</publishTime>
+    </File>
+    <File Include="Content/Login/LeftTGLogo.jpg">
+      <publishTime>05/25/2023 22:56:57</publishTime>
+    </File>
+    <File Include="Content/Login/logo.cec94760.svg">
+      <publishTime>07/09/2022 11:34:37</publishTime>
+    </File>
+    <File Include="Content/Login/OIP.jpg">
+      <publishTime>05/25/2023 22:53:37</publishTime>
+    </File>
+    <File Include="Content/Login/suzuki-bike.png">
+      <publishTime>07/09/2022 11:34:37</publishTime>
+    </File>
+    <File Include="Content/Login/Suzuki-Logo.jpg">
+      <publishTime>07/09/2022 11:34:37</publishTime>
+    </File>
+    <File Include="Content/Login/Suzuki-Logo.png">
+      <publishTime>07/09/2022 11:34:37</publishTime>
+    </File>
+    <File Include="Content/Login/TG_MainLogo.jpg">
+      <publishTime>05/25/2023 22:44:28</publishTime>
+    </File>
+    <File Include="Content/Login/zerodha.referral.js.download">
+      <publishTime>07/09/2022 11:34:37</publishTime>
+    </File>
+    <File Include="Content/Site.css">
+      <publishTime>09/06/2022 22:18:59</publishTime>
+    </File>
+    <File Include="favicon.ico">
+      <publishTime>07/09/2022 11:34:37</publishTime>
+    </File>
+    <File Include="fonts/glyphicons-halflings-regular.eot">
+      <publishTime>07/09/2022 11:34:37</publishTime>
+    </File>
+    <File Include="fonts/glyphicons-halflings-regular.svg">
+      <publishTime>07/09/2022 11:34:37</publishTime>
+    </File>
+    <File Include="fonts/glyphicons-halflings-regular.ttf">
+      <publishTime>07/09/2022 11:34:37</publishTime>
+    </File>
+    <File Include="fonts/glyphicons-halflings-regular.woff">
+      <publishTime>07/09/2022 11:34:37</publishTime>
+    </File>
+    <File Include="fonts/glyphicons-halflings-regular.woff2">
+      <publishTime>07/09/2022 11:34:37</publishTime>
+    </File>
+    <File Include="Global.asax">
+      <publishTime>07/09/2022 11:34:37</publishTime>
+    </File>
+    <File Include="Models/CVPortalModel.edmx.diagram">
+      <publishTime>05/26/2023 14:09:59</publishTime>
+    </File>
+    <File Include="Scripts/bootstrap.js">
+      <publishTime>07/09/2022 11:34:37</publishTime>
+    </File>
+    <File Include="Scripts/bootstrap.min.js">
+      <publishTime>07/09/2022 11:34:37</publishTime>
+    </File>
+    <File Include="Scripts/jquery-3.4.1.js">
+      <publishTime>07/09/2022 11:34:37</publishTime>
+    </File>
+    <File Include="Scripts/jquery-3.4.1.min.js">
+      <publishTime>07/09/2022 11:34:37</publishTime>
+    </File>
+    <File Include="Scripts/jquery-3.4.1.min.map">
+      <publishTime>07/09/2022 11:34:37</publishTime>
+    </File>
+    <File Include="Scripts/jquery-3.4.1.slim.js">
+      <publishTime>07/09/2022 11:34:37</publishTime>
+    </File>
+    <File Include="Scripts/jquery-3.4.1.slim.min.js">
+      <publishTime>07/09/2022 11:34:37</publishTime>
+    </File>
+    <File Include="Scripts/jquery-3.4.1.slim.min.map">
+      <publishTime>07/09/2022 11:34:37</publishTime>
+    </File>
+    <File Include="Scripts/jquery-ui.min.js">
+      <publishTime>07/09/2022 23:33:08</publishTime>
+    </File>
+    <File Include="Scripts/jquery.validate.js">
+      <publishTime>07/09/2022 11:34:37</publishTime>
+    </File>
+    <File Include="Scripts/jquery.validate.min.js">
+      <publishTime>07/09/2022 11:34:37</publishTime>
+    </File>
+    <File Include="Scripts/jquery.validate.unobtrusive.js">
+      <publishTime>07/09/2022 11:34:37</publishTime>
+    </File>
+    <File Include="Scripts/jquery.validate.unobtrusive.min.js">
+      <publishTime>07/09/2022 11:34:37</publishTime>
+    </File>
+    <File Include="Scripts/modernizr-2.8.3.js">
+      <publishTime>07/09/2022 11:34:37</publishTime>
+    </File>
+    <File Include="Views/Account/CustomerLogin.cshtml">
+      <publishTime>05/26/2023 11:37:58</publishTime>
+    </File>
+    <File Include="Views/Account/ForgotPassword.cshtml">
+      <publishTime>05/26/2023 11:37:57</publishTime>
+    </File>
+    <File Include="Views/Account/Login.cshtml">
+      <publishTime>05/26/2023 11:35:43</publishTime>
+    </File>
+    <File Include="Views/Account/Redirect.cshtml">
+      <publishTime>05/26/2023 11:35:52</publishTime>
+    </File>
+    <File Include="Views/Account/ResetPassword.cshtml">
+      <publishTime>05/26/2023 12:03:16</publishTime>
+    </File>
+    <File Include="Views/Account/VendorLogin.cshtml">
+      <publishTime>05/26/2023 11:37:55</publishTime>
+    </File>
+    <File Include="Views/Customers/CustomerIndex.cshtml">
+      <publishTime>09/01/2022 13:14:57</publishTime>
+    </File>
+    <File Include="Views/Customers/CustomerStep1.cshtml">
+      <publishTime>04/05/2023 18:10:37</publishTime>
+    </File>
+    <File Include="Views/Customers/CustomerStep2.cshtml">
+      <publishTime>05/26/2023 20:11:05</publishTime>
+    </File>
+    <File Include="Views/Customers/CustomerStep3.cshtml">
+      <publishTime>05/26/2023 20:24:09</publishTime>
+    </File>
+    <File Include="Views/Customers/CustomerStep4.cshtml">
+      <publishTime>03/19/2023 15:00:06</publishTime>
+    </File>
+    <File Include="Views/Customers/FinalForm.cshtml">
+      <publishTime>07/18/2022 09:47:54</publishTime>
+    </File>
+    <File Include="Views/Shared/Error.cshtml">
+      <publishTime>07/09/2022 11:34:37</publishTime>
+    </File>
+    <File Include="Views/Shared/_LayoutInner.cshtml">
+      <publishTime>05/26/2023 13:40:59</publishTime>
+    </File>
+    <File Include="Views/Shared/_LayoutOuter.cshtml">
+      <publishTime>07/14/2022 13:37:50</publishTime>
+    </File>
+    <File Include="Views/Vendors/FinalForm.cshtml">
+      <publishTime>07/12/2022 23:01:50</publishTime>
+    </File>
+    <File Include="Views/Vendors/VendorIndex.cshtml">
+      <publishTime>09/01/2022 13:14:57</publishTime>
+    </File>
+    <File Include="Views/Vendors/VendorStep1.cshtml">
+      <publishTime>04/05/2023 19:38:38</publishTime>
+    </File>
+    <File Include="Views/Vendors/VendorStep2.cshtml">
+      <publishTime>05/27/2023 11:59:08</publishTime>
+    </File>
+    <File Include="Views/Vendors/VendorStep3.cshtml">
+      <publishTime>03/19/2023 14:58:13</publishTime>
+    </File>
+    <File Include="Views/Vendors/VendorStep4.cshtml">
+      <publishTime>03/19/2023 14:58:39</publishTime>
+    </File>
+    <File Include="Views/Web.config">
+      <publishTime>07/09/2022 11:34:37</publishTime>
+    </File>
+    <File Include="Views/_ViewStart.cshtml">
+      <publishTime>07/09/2022 11:34:37</publishTime>
+    </File>
+    <File Include="Web.config">
+      <publishTime>05/28/2023 17:57:01</publishTime>
+    </File>
+  </ItemGroup>
+</Project>
